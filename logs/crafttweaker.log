@@ -1,24 +1,24 @@
-[19:20:18.924][INFO][CraftTweaker-EarlyInit]: CraftTweaker is running on a Minecraft 1.20.1 production client modded with platform Forge
-[19:20:18.943][INFO][CraftTweaker-EarlyInit]: Successfully injected RecipeFS file system
-[19:20:19.001][INFO][CraftTweaker-Plugins]: Successfully identified and loaded plugin crafttweaker:builtin
-[19:20:19.003][INFO][CraftTweaker-Plugins]: Successfully identified and loaded plugin crafttweaker:builtin_forge
-[19:20:19.004][INFO][CraftTweaker-Plugins]: Successfully identified and loaded plugin farmersdelight:crafttweaker_plugin
-[19:20:19.005][INFO][CraftTweaker-Plugins]: Successfully identified and loaded plugin refurbished_furniture:plugin
-[19:20:20.188][INFO][CraftTweaker]: The following mods have explicit CraftTweaker support through the default plugin:
-[19:20:20.191][INFO][CraftTweaker]: - 'crafttweaker' at version '14.0.60'
-[19:20:20.191][INFO][CraftTweaker]: - 'farmersdelight' at version '1.20.1-1.3.3'
-[19:20:20.191][INFO][CraftTweaker]: - 'refurbished_furniture' at version '1.0.20'
-[19:20:36.602][INFO][CraftTweaker-ZenCode]: Started loading scripts for loader 'initialize'
-[19:20:37.102][INFO][CraftTweaker-ZenCode]: Compiling and executing scripts
-[19:20:37.154][INFO][CraftTweaker-ZenCode]: Successfully initialized modules [crafttweaker, expansions]
-[19:20:37.284][INFO][CraftTweaker-ZenCode]: Execution for loader 'initialize' completed successfully
-[19:21:53.234][INFO][CraftTweaker-ZenCode]: Started loading scripts for loader 'tags'
-[19:21:53.250][INFO][CraftTweaker-ZenCode]: Compiling and executing scripts
-[19:21:53.262][INFO][CraftTweaker-ZenCode]: Successfully initialized modules [crafttweaker, expansions]
-[19:21:53.269][INFO][CraftTweaker-ZenCode]: Execution for loader 'tags' completed successfully
-[19:21:53.898][INFO][CraftTweaker]: CraftTweaker reload starting!
-[19:21:53.902][INFO][CraftTweaker-ZenCode]: Started loading scripts for loader 'crafttweaker'
-[19:21:53.914][INFO][CraftTweaker-ZenCode]: Compiling and executing scripts
-[19:21:54.166][INFO][CraftTweaker-ZenCode]: Successfully initialized modules [mods, crafttweaker, expansions]
-[19:21:54.172][INFO][CraftTweaker-ZenCode]: Execution for loader 'crafttweaker' completed successfully
-[19:21:54.173][INFO][CraftTweaker]: CraftTweaker reload complete!
+[12:24:35.925][INFO][CraftTweaker-EarlyInit]: CraftTweaker is running on a Minecraft 1.20.1 production client modded with platform Forge
+[12:24:35.942][INFO][CraftTweaker-EarlyInit]: Successfully injected RecipeFS file system
+[12:24:35.980][INFO][CraftTweaker-Plugins]: Successfully identified and loaded plugin crafttweaker:builtin
+[12:24:35.981][INFO][CraftTweaker-Plugins]: Successfully identified and loaded plugin crafttweaker:builtin_forge
+[12:24:35.983][INFO][CraftTweaker-Plugins]: Successfully identified and loaded plugin farmersdelight:crafttweaker_plugin
+[12:24:35.983][INFO][CraftTweaker-Plugins]: Successfully identified and loaded plugin refurbished_furniture:plugin
+[12:24:36.523][INFO][CraftTweaker]: The following mods have explicit CraftTweaker support through the default plugin:
+[12:24:36.523][INFO][CraftTweaker]: - 'crafttweaker' at version '14.0.60'
+[12:24:36.523][INFO][CraftTweaker]: - 'farmersdelight' at version '1.20.1-1.3.3'
+[12:24:36.523][INFO][CraftTweaker]: - 'refurbished_furniture' at version '1.0.20'
+[12:24:50.335][INFO][CraftTweaker-ZenCode]: Started loading scripts for loader 'initialize'
+[12:24:51.091][INFO][CraftTweaker-ZenCode]: Compiling and executing scripts
+[12:24:51.273][INFO][CraftTweaker-ZenCode]: Successfully initialized modules [crafttweaker, expansions]
+[12:24:51.553][INFO][CraftTweaker-ZenCode]: Execution for loader 'initialize' completed successfully
+[12:26:35.452][INFO][CraftTweaker-ZenCode]: Started loading scripts for loader 'tags'
+[12:26:35.527][INFO][CraftTweaker-ZenCode]: Compiling and executing scripts
+[12:26:35.541][INFO][CraftTweaker-ZenCode]: Successfully initialized modules [crafttweaker, expansions]
+[12:26:35.547][INFO][CraftTweaker-ZenCode]: Execution for loader 'tags' completed successfully
+[12:26:36.112][INFO][CraftTweaker]: CraftTweaker reload starting!
+[12:26:36.115][INFO][CraftTweaker-ZenCode]: Started loading scripts for loader 'crafttweaker'
+[12:26:36.128][INFO][CraftTweaker-ZenCode]: Compiling and executing scripts
+[12:26:36.456][INFO][CraftTweaker-ZenCode]: Successfully initialized modules [mods, crafttweaker, expansions]
+[12:26:36.462][INFO][CraftTweaker-ZenCode]: Execution for loader 'crafttweaker' completed successfully
+[12:26:36.463][INFO][CraftTweaker]: CraftTweaker reload complete!

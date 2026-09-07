@@ -8,7 +8,7 @@
 	// Some schematic files might contain jigsaw or structure blocks. These are by default ignored during structure generation.
 	"generationIgnoreJigsawAndStructureBlocks": false,
 	// Whether the blocks from the generated structure should be protected from breaking/griefing.
-	"protectStructureBlocks": false,
+	"protectStructureBlocks": true,
 	// Whether entities spawned inside the generated structure should be protected from damage.
 	"protectSpawnedEntities": false,
 	// If enabled, players that are in creative mode will be able to break and place the structure blocks.
@@ -31,13 +31,13 @@
 	// min: -1E7, max: 1E7
 	"generatedStructureZPosition": 0,
 	// If the generatedStructureOffset config options should be used.
-	"shouldUseStructureOffset": false,
+	"shouldUseStructureOffset": true,
 	// The x offset for the generated structure. Used when shouldUseStructureOffset is enabled.
 	// min: -1000, max: 1000
 	"generatedStructureXOffset": 0,
 	// The y offset for the generated structure. Can for example be set to -1 if you notice a building always spawns one block too high. Used when shouldUseStructureOffset is enabled.
 	// min: -1000, max: 1000
-	"generatedStructureYOffset": 0,
+	"generatedStructureYOffset": 19,
 	// The z offset for the generated structure. Used when shouldUseStructureOffset is enabled.
 	// min: -1000, max: 1000
 	"generatedStructureZOffset": 0,
@@ -53,14 +53,14 @@
 	// min: -1E7, max: 1E7
 	"spawnZCoordinate": 0,
 	// If the spawnCoordOffset config options should be used.
-	"shouldUseSpawnCoordOffsets": false,
+	"shouldUseSpawnCoordOffsets": true,
 	// The X coordinate offset of the spawn when shouldUseSpawnCoordOffsets is enabled.
 	// min: -1000, max: 1000
-	"spawnXCoordOffset": 0,
+	"spawnXCoordOffset": 34,
 	// The Y coordinate offset of the spawn when shouldUseSpawnCoordOffsets is enabled.
 	// min: -1000, max: 1000
-	"spawnYCoordOffset": 0,
+	"spawnYCoordOffset": 14,
 	// The Z coordinate offset of the spawn when shouldUseSpawnCoordOffsets is enabled.
 	// min: -1000, max: 1000
-	"spawnZCoordOffset": 0
+	"spawnZCoordOffset": -14
 }

@@ -1,5 +1,6 @@
 // To generate missing and modded biomes in this list; create a new world once,
 // Any biome listed below without an ! at the start will be randomly chosen to spawn in,
+
 biomesoplenty:redwood_forest
 
 !terralith:alpha_islands,
@@ -127,7 +128,6 @@ biomesoplenty:redwood_forest
 !biomesoplenty:lavender_field,
 !terralith:lavender_forest,
 !terralith:lavender_valley,
-!dimdoors:limbo,
 !minecraft:lukewarm_ocean,
 !climaterivers:lukewarm_river,
 !minecraft:lush_caves,

@@ -1,0 +1,210 @@
+[
+  {
+    "uuid": "aa88add0-bc48-4e1d-bc7d-deac2d196c19",
+    "name": "_Apotheotic_",
+    "lives": 3,
+    "team": {
+      "id": "00000000-0000-0000-0000-000000000000",
+      "lifeSetting": "SHARE",
+      "rewardSetting": "ALL",
+      "players": [
+        {
+          "uuid": "aa88add0-bc48-4e1d-bc7d-deac2d196c19",
+          "owner": true,
+          "inTeam": true,
+          "name": "_Apotheotic_"
+        }
+      ],
+      "reputations": [],
+      "questDataList": [
+        {
+          "questId": "833c3a3d-fe43-4180-adaf-b44f82bebafc",
+          "questData": {
+            "rewards": [
+              false
+            ],
+            "completed": false,
+            "claimed": false,
+            "available": true,
+            "time": 0,
+            "tasks": [
+              {
+                "completed": false
+              }
+            ]
+          }
+        },
+        {
+          "questId": "de97bc46-dbca-4a87-a117-08d3454594ed",
+          "questData": {
+            "rewards": [
+              false
+            ],
+            "completed": false,
+            "claimed": false,
+            "available": true,
+            "time": 0,
+            "tasks": [
+              {
+                "completed": false,
+                "count": 1,
+                "killed": [
+                  0
+                ]
+              },
+              {
+                "completed": false,
+                "count": 1,
+                "killed": [
+                  0
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "questId": "c4e96b7e-3d98-45ba-a9e5-95c07d22a6d3",
+          "questData": {
+            "rewards": [
+              false
+            ],
+            "completed": false,
+            "claimed": false,
+            "available": true,
+            "time": 0,
+            "tasks": [
+              {
+                "completed": false,
+                "count": 3,
+                "progress": [
+                  1,
+                  1,
+                  0
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "questId": "074804ea-0d4f-444d-a4b1-eaaeb88a0206",
+          "questData": {
+            "rewards": [
+              false
+            ],
+            "completed": false,
+            "claimed": false,
+            "available": true,
+            "time": 0,
+            "tasks": [
+              {
+                "completed": false,
+                "count": 1,
+                "progress": [
+                  0
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "questId": "99bc0f9c-a328-4a10-a001-db856765cd6d",
+          "questData": {
+            "rewards": [
+              false
+            ],
+            "completed": false,
+            "claimed": false,
+            "available": true,
+            "time": 0,
+            "tasks": [
+              {
+                "completed": false,
+                "count": 2,
+                "progress": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "questId": "4f2ab8da-9454-4ac9-aef8-991a7e1c83e6",
+          "questData": {
+            "rewards": [
+              false
+            ],
+            "completed": false,
+            "claimed": false,
+            "available": true,
+            "time": 0,
+            "tasks": [
+              {
+                "completed": false,
+                "count": 1,
+                "progress": [
+                  0
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "questId": "b14bedc4-9d36-4a06-a141-30d59c1cb21f",
+          "questData": {
+            "rewards": [
+              false
+            ],
+            "completed": false,
+            "claimed": false,
+            "available": true,
+            "time": 0,
+            "tasks": [
+              {
+                "completed": false
+              }
+            ]
+          }
+        },
+        {
+          "questId": "61c3cc85-3dde-458a-a858-cc8347782f9c",
+          "questData": {
+            "rewards": [
+              false
+            ],
+            "completed": false,
+            "claimed": false,
+            "available": true,
+            "time": 0,
+            "tasks": [
+              {
+                "completed": false
+              }
+            ]
+          }
+        },
+        {
+          "questId": "23c1c9c7-3c34-411a-abb5-015460c2fc86",
+          "questData": {
+            "rewards": [
+              false
+            ],
+            "completed": false,
+            "claimed": false,
+            "available": true,
+            "time": 0,
+            "tasks": [
+              {
+                "completed": false
+              }
+            ]
+          }
+        }
+      ],
+      "invites": []
+    },
+    "playedLore": false,
+    "receivedBook": true,
+    "groupData": {}
+  }
+]
