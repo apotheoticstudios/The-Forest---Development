@@ -2,7 +2,6 @@
 // Any biome listed below without an ! at the start will be randomly chosen to spawn in,
 
 biomesoplenty:redwood_forest
-
 !terralith:alpha_islands,
 !terralith:alpha_islands_winter,
 !terralith:alpine_grove,

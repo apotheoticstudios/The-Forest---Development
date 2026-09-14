@@ -1,9 +1,9 @@
 -----------------------------------------------------------------------------------
-DateTime: 07.09.2026 12:24:17:043 +10:00; PID: 60209
+DateTime: 14.09.2026 14:26:46:016 +10:00; PID: 38859
 This file contains the stderr stream of the Minecraft process logged to a file.
 It does not include stdout or log (log4j) messages to avoid performance impact.
 -----------------------------------------------------------------------------------
-[12:24:35:644] [STDERR]: Sep 07, 2026 12:24:35 PM net.norevy.optileaves.optileaves <init>
-[12:24:35:644] [STDERR]: INFO: [OptiLeaves] Starting initialization...
-[12:24:35:647] [STDERR]: Sep 07, 2026 12:24:35 PM net.norevy.optileaves.config.optileavesConfig load
-[12:24:35:647] [STDERR]: INFO: Loading configuration from /Users/bowieconnors/Documents/GitHub/Instances/The-Forest---Development/config/optileaves.json
+[14:27:08:895] [STDERR]: Sep 14, 2026 2:27:08 PM net.norevy.optileaves.optileaves <init>
+[14:27:08:895] [STDERR]: INFO: [OptiLeaves] Starting initialization...
+[14:27:08:897] [STDERR]: Sep 14, 2026 2:27:08 PM net.norevy.optileaves.config.optileavesConfig load
+[14:27:08:897] [STDERR]: INFO: Loading configuration from /Users/bowieconnors/Documents/GitHub/Instances/The-Forest---Development/config/optileaves.json
