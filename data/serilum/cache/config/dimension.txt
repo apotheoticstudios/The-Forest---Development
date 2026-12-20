@@ -1,0 +1,4 @@
+minecraft:the_nether
+minecraft:the_end
+minecraft:overworld
+gore_edition:the_xash

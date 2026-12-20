@@ -1,0 +1,12 @@
+
+[chain_lightning]
+	#Maximum distance per jump in blocks.
+	#Range: 1.0 ~ 16.0
+	jump_range = 6.0
+	#Damage dealt to each secondary target in health points.
+	#Range: 0.5 ~ 40.0
+	jump_damage = 3.0
+	#Ticks between chains for the same attacker.
+	#Range: 1 ~ 200
+	cooldown_ticks = 8
+

@@ -4,4 +4,10 @@ blood_spatter_lifetime = 600
 #How loud the blood spatters are.
 #Range: 0.0 ~ 1.0
 blood_spatter_sound_volume = 0.75
+#The friction defines how much resistance the blood spray particle will encounter in the air. A lower value means the blood spray will go farther.
+#Range: 0.0 ~ 1.0
+blood_spray_friction = 0.5
+#How large the blood mist produced from projectiles should be.
+#Range: 0 ~ 10
+blood_mist_scale = 3
 

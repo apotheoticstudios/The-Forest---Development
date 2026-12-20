@@ -1,0 +1,11 @@
+{
+	"//": "These settings are easier to change in-game! Mod List -> Configurable Extra Mob Drops -> Config",
+	"Enable Configurable Extra Mob Drops": {
+		"//": "Whether Configurable Extra Mob Drops is enabled. When disabled, none of its features run and its other settings are hidden. Takes effect after a restart.",
+		"value": true
+	},
+	"onlyOneRandomDrop": {
+		"//": "Whether a mob drops only one of its extra drops, picked at random from the ones that passed their drop chance.",
+		"value": false
+	}
+}

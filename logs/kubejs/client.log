@@ -1,10 +1,10 @@
-[14:27:11] [INIT] KubeJS 2001.6.5-build.16; MC 2001 forge
-[14:27:11] [INIT] Loaded plugins:
-[14:27:11] [INIT] - dev.latvian.mods.kubejs.forge.BuiltinKubeJSForgePlugin
-[14:27:11] [INIT] - dev.latvian.mods.kubejs.forge.BuiltinKubeJSForgeClientPlugin
-[14:27:11] [INIT] - io.github.mortuusars.exposure.integration.kubejs.ExposureJSPlugin
-[14:27:11] [INIT] - com.tacz.guns.compat.kubejs.TimelessKubeJSPlugin
-[14:27:11] [INFO] Loaded script client_scripts:tooltips.js in 0.001 s
-[14:27:11] [INFO] Loaded 1/1 KubeJS client scripts in 0.015 s with 0 errors and 0 warnings
-[14:27:18] [INFO] Client resource reload complete!
-[14:28:10] [ERROR] ! tooltips.js#6: Error in 'ItemEvents.tooltip': TypeError: Cannot read property "id" from undefined
+[09:34:03] [INIT] KubeJS 2001.6.5-build.16; MC 2001 forge
+[09:34:03] [INIT] Loaded plugins:
+[09:34:03] [INIT] - dev.latvian.mods.kubejs.forge.BuiltinKubeJSForgePlugin
+[09:34:03] [INIT] - dev.latvian.mods.kubejs.forge.BuiltinKubeJSForgeClientPlugin
+[09:34:03] [INIT] - io.github.mortuusars.exposure.forge.integration.kubejs.ExposureKubeJSPlugin
+[09:34:03] [INIT] - com.tacz.guns.compat.kubejs.TimelessKubeJSPlugin
+[09:34:03] [INFO] Loaded script client_scripts:tooltips.js in 0.001 s
+[09:34:03] [INFO] Loaded 1/1 KubeJS client scripts in 0.009 s with 0 errors and 0 warnings
+[09:34:06] [INFO] Client resource reload complete!
+[09:35:30] [ERROR] ! tooltips.js#6: Error in 'ItemEvents.tooltip': TypeError: Cannot read property "id" from undefined

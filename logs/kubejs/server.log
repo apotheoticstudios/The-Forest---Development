@@ -1,16 +1,16 @@
-[14:27:52] [INIT] KubeJS 2001.6.5-build.16; MC 2001 forge
-[14:27:52] [INIT] Loaded plugins:
-[14:27:52] [INIT] - dev.latvian.mods.kubejs.forge.BuiltinKubeJSForgePlugin
-[14:27:52] [INIT] - dev.latvian.mods.kubejs.forge.BuiltinKubeJSForgeClientPlugin
-[14:27:52] [INIT] - io.github.mortuusars.exposure.integration.kubejs.ExposureJSPlugin
-[14:27:52] [INIT] - com.tacz.guns.compat.kubejs.TimelessKubeJSPlugin
-[14:27:53] [INFO] Loaded script server_scripts:iron_tools_recipes.js in 0.005 s
-[14:27:53] [INFO] Loaded script server_scripts:recipes.js in 0.002 s
-[14:27:53] [INFO] Loaded 2/2 KubeJS server scripts in 0.018 s with 0 errors and 0 warnings
-[14:27:53] [INFO] Scripts loaded
-[14:27:53] [INFO] Initializing recipe event...
-[14:27:55] [INFO] Processing recipes...
-[14:27:55] [INFO] Found 10955 recipes in 84.13 ms
-[14:27:55] [INFO] Posted recipe events in 123.1 ms
-[14:27:55] [INFO] Added 13 recipes, removed 49 recipes, modified 1 recipes, with 0 failed recipes in 153.5 ms
-[14:28:00] [INFO] Server resource reload complete!
+[09:35:13] [INIT] KubeJS 2001.6.5-build.16; MC 2001 forge
+[09:35:13] [INIT] Loaded plugins:
+[09:35:13] [INIT] - dev.latvian.mods.kubejs.forge.BuiltinKubeJSForgePlugin
+[09:35:13] [INIT] - dev.latvian.mods.kubejs.forge.BuiltinKubeJSForgeClientPlugin
+[09:35:13] [INIT] - io.github.mortuusars.exposure.forge.integration.kubejs.ExposureKubeJSPlugin
+[09:35:13] [INIT] - com.tacz.guns.compat.kubejs.TimelessKubeJSPlugin
+[09:35:13] [INFO] Loaded script server_scripts:iron_tools_recipes.js in 0.003 s
+[09:35:13] [INFO] Loaded script server_scripts:recipes.js in 0.001 s
+[09:35:13] [INFO] Loaded 2/2 KubeJS server scripts in 0.009 s with 0 errors and 0 warnings
+[09:35:13] [INFO] Scripts loaded
+[09:35:13] [INFO] Initializing recipe event...
+[09:35:15] [INFO] Processing recipes...
+[09:35:15] [INFO] Found 11114 recipes in 120.5 ms
+[09:35:15] [INFO] Posted recipe events in 160.3 ms
+[09:35:15] [INFO] Added 13 recipes, removed 49 recipes, modified 1 recipes, with 0 failed recipes in 65.18 ms
+[09:35:20] [INFO] Server resource reload complete!

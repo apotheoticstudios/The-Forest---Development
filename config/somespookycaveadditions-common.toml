@@ -21,6 +21,10 @@
 	enableBlackout = true
 	#Enables the Tremble event.
 	enableTremble = true
+	#Enables Mining Echo while the player breaks blocks.
+	enableMiningEcho = true
+	#Enables the Dust Silhouette event in caves.
+	enableDustSilhouette = true
 
 #Dreadmeter accumulation. dread_level is stored server-side per player and clamped between 0 and maxLevel.
 [dreadmeter]
@@ -198,6 +202,36 @@
 	#Maximum height above player searched for Tremble ceiling blocks.
 	#Range: 1 ~ 64
 	trembleFallingBlockMaxHeight = 12
+	#Weight for Mining Echo when a block is successfully mined.
+	#Range: 0.0 ~ 1.0
+	miningEchoChance = 0.16
+	#Minimum Mining Echo duration; 80 ticks is 4 seconds.
+	#Range: 20 ~ 1200
+	miningEchoMinDurationTicks = 80
+	#Maximum Mining Echo duration; 240 ticks is 12 seconds.
+	#Range: 20 ~ 1200
+	miningEchoMaxDurationTicks = 240
+	#Minimum delay before a mining sound echoes.
+	#Range: 1 ~ 200
+	miningEchoMinDelayTicks = 10
+	#Maximum delay before a mining sound echoes.
+	#Range: 1 ~ 200
+	miningEchoMaxDelayTicks = 30
+	#Maximum number of moving echoes played at once.
+	#Range: 1 ~ 16
+	miningEchoMaxActiveEchoes = 4
+	#Base weight for Dust Silhouette.
+	#Range: 0.0 ~ 1.0
+	dustSilhouetteChance = 0.14
+	#Minimum Dust Silhouette duration.
+	#Range: 40 ~ 1200
+	dustSilhouetteMinDurationTicks = 120
+	#Maximum Dust Silhouette duration.
+	#Range: 40 ~ 1200
+	dustSilhouetteMaxDurationTicks = 200
+	#Dust particles emitted to form and fade the silhouette.
+	#Range: 1 ~ 200
+	dustSilhouetteParticlesPerTick = 22
 
 #Mechanic-specific values used by later implementation steps.
 [mechanics]

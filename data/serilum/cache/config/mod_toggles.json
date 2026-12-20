@@ -1,0 +1,11 @@
+{
+	"biomespawnpoint": {
+		"collective_list": true
+	},
+	"configurableextramobdrops": {
+		"collective_list": true
+	},
+	"starterstructure": {
+		"collective_list": true
+	}
+}

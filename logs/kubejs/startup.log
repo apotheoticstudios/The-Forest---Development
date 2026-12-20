@@ -1,9 +1,9 @@
-[14:27:10] [INIT] KubeJS 2001.6.5-build.16; MC 2001 forge
-[14:27:10] [INIT] Loaded plugins:
-[14:27:10] [INIT] - dev.latvian.mods.kubejs.forge.BuiltinKubeJSForgePlugin
-[14:27:10] [INIT] - dev.latvian.mods.kubejs.forge.BuiltinKubeJSForgeClientPlugin
-[14:27:10] [INIT] - io.github.mortuusars.exposure.integration.kubejs.ExposureJSPlugin
-[14:27:10] [INIT] - com.tacz.guns.compat.kubejs.TimelessKubeJSPlugin
-[14:27:11] [INFO] Loaded script startup_scripts:potion_stack.js in 0.052 s
-[14:27:11] [INFO] Loaded script startup_scripts:block_properties.js in 0.002 s
-[14:27:11] [INFO] Loaded 2/2 KubeJS startup scripts in 0.492 s with 0 errors and 0 warnings
+[09:34:03] [INIT] KubeJS 2001.6.5-build.16; MC 2001 forge
+[09:34:03] [INIT] Loaded plugins:
+[09:34:03] [INIT] - dev.latvian.mods.kubejs.forge.BuiltinKubeJSForgePlugin
+[09:34:03] [INIT] - dev.latvian.mods.kubejs.forge.BuiltinKubeJSForgeClientPlugin
+[09:34:03] [INIT] - io.github.mortuusars.exposure.forge.integration.kubejs.ExposureKubeJSPlugin
+[09:34:03] [INIT] - com.tacz.guns.compat.kubejs.TimelessKubeJSPlugin
+[09:34:03] [INFO] Loaded script startup_scripts:potion_stack.js in 0.02 s
+[09:34:03] [INFO] Loaded script startup_scripts:block_properties.js in 0.001 s
+[09:34:03] [INFO] Loaded 2/2 KubeJS startup scripts in 0.256 s with 0 errors and 0 warnings

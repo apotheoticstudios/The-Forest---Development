@@ -50,7 +50,6 @@
 
 	[notifications.general]
 		disable_all_notifications = true
-		host_world_ip_warning = false
 		update_notifications = false
 		screenshot_toast_duration = 1
 		message_sound = false
@@ -97,7 +96,14 @@
 		"screenshot_quick_action_#4_-_bottom_right" = 4
 
 [__meta]
-	version = 12
+	version = 13
+
+	[__meta.migration_log]
+
+		[__meta.migration_log.12]
+
+			[__meta.migration_log.12.changed]
+				"notifications.general.host_world_ip_warning" = false
 
 [cosmetics]
 

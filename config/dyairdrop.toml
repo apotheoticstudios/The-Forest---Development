@@ -2,7 +2,7 @@
 [worldevents]
 	#是否启用全局空投事件
 	enable = false
-	#每次空投的时间间隔
+	#每次空投的时间间隔，以天为单位
 	gap = 10.0
 	#空投的最大等级（需要和对应空投文件的数量一致）
 	maxlevel = 5.0
@@ -43,4 +43,25 @@
 	MedicalairdropWeight = 0.0
 	#信号枪召唤小型空投的权重
 	SmallairdropWeight = 0.0
+
+[debug]
+	debugmode = false
+
+[mapcompat]
+	#全局空投是否允许放置坐标
+	enableglobalcoordinates = true
+	#上锁空投被打开后是否删除地图标记
+	remove_waypoint_on_open = true
+	#全局空投地图标记受众：ALL=全服，DIMENSION=仅空投所在维度，RADIUS=该维度内半径范围，NONE=不添加
+	#Allowed Values: ALL, DIMENSION, RADIUS, NONE
+	global_waypoint_scope = "DIMENSION"
+	#全局空投 RADIUS 模式的半径（格）
+	#Range: 1 ~ 100000
+	global_waypoint_radius = 500
+	#信号枪空投地图标记受众：ALL=全服，DIMENSION=仅空投所在维度，RADIUS=该维度内半径范围，SHOOTER=仅发射者，NONE=不添加
+	#Allowed Values: ALL, DIMENSION, RADIUS, SHOOTER, NONE
+	signalgun_waypoint_scope = "DIMENSION"
+	#信号枪 RADIUS 模式的半径（格）
+	#Range: 1 ~ 100000
+	signalgun_waypoint_radius = 500
 

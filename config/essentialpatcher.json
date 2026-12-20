@@ -4,6 +4,8 @@
   "disableNewCosmeticDots": true,
   "hideCosmeticsInInventoryWithShaders": true,
   "fixShaderGlintCorruption": true,
+  "showDelistedCosmetics": true,
+  "hideEssentialCosmetics": false,
   "disableTelemetry": true,
   "disableFPSTelemetry": true,
   "disableImpressionTracking": true,
@@ -21,6 +23,7 @@
   "disableWikiToast": true,
   "skipCommunityRules": true,
   "hideAnnouncementChannel": true,
+  "hideMenuPaperdoll": false,
   "disableAutoUpdate": true,
   "httpCosmeticSync": true,
   "httpCosmeticSyncBaseUrl": "https://cosmetics.leclowndu93150.dev"

@@ -1457,12 +1457,6 @@
     },
     "done": true
   },
-  "minecraft:adventure/sleep_in_bed": {
-    "criteria": {
-      "slept_in_bed": "2026-09-14 14:33:03 +1000"
-    },
-    "done": true
-  },
   "minecraft:husbandry/root": {
     "criteria": {
       "consumed_item": "2026-09-14 14:29:36 +1000"
@@ -1474,6 +1468,18 @@
       "bread": "2026-09-14 14:29:36 +1000"
     },
     "done": false
+  },
+  "minecraft:adventure/sleep_in_bed": {
+    "criteria": {
+      "slept_in_bed": "2026-09-14 14:33:03 +1000"
+    },
+    "done": true
+  },
+  "butchery:firstjoin": {
+    "criteria": {
+      "firstjoin_0": "2026-12-21 09:35:26 +1000"
+    },
+    "done": true
   },
   "DataVersion": 3465
 }

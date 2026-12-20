@@ -10,9 +10,13 @@
     "enableImage": true,
     "userContentReplaces": false,
     "hideChatWhenSleeping": true,
-    "eyeAnimationSpeedMs": 100
+    "eyeAnimationSpeedMs": 100,
+    "hideHudMessagesWhenSleeping": false,
+    "textScale": 1.0,
+    "imageScale": 1.0
   },
   "server": {
-    "resetPhantomTimerForNonSleepers": true
+    "resetPhantomTimerForNonSleepers": true,
+    "suppressVanillaSleepMessages": false
   }
 }
